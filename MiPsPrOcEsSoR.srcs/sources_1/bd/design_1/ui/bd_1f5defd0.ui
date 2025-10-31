@@ -1,0 +1,19 @@
+{
+   guistr: "# # String gsaved with Nlview 6.5.12  2016-01-29 bk=1.3547 VDI=39 GEI=35 GUI=JA:1.6
+#  -string -flagsOSRD
+preplace port clk -pg 1 -y 30 -defaultsOSRD
+preplace inst vio_0 -pg 1 -lvl 1 -y 100 -defaultsOSRD
+preplace inst MIPS_top_0 -pg 1 -lvl 3 -y 60 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 2 -y -130 -defaultsOSRD
+preplace netloc Net4 1 0 4 -180 -30 NJ -10 NJ -60 680
+preplace netloc Net5 1 0 4 -170 -20 NJ 0 NJ -50 670
+preplace netloc Net6 1 0 4 -130 250 NJ 190 NJ 190 640
+preplace netloc vio_0_probe_out0 1 1 2 NJ 70 NJ
+preplace netloc clk_1 1 0 3 -200 260 NJ 50 NJ
+preplace netloc Net1 1 0 4 -150 230 NJ 200 NJ 200 700
+preplace netloc Net 1 0 4 -160 220 NJ 170 NJ 170 660
+preplace netloc Net2 1 0 4 -140 240 NJ 180 NJ 180 650
+preplace netloc Net3 1 0 4 -190 -120 NJ -250 NJ -250 690
+levelinfo -pg 1 -220 0 300 530 720 -top -260 -bot 270
+",
+}

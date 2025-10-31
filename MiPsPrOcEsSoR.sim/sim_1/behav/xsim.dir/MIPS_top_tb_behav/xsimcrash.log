@@ -1,0 +1,42 @@
+Unable to capture context for thread 12896 in process 9804, can not generate back trace
+Unable to capture context for thread 18388 in process 9804, can not generate back trace
+Unable to capture context for thread 23264 in process 9804, can not generate back trace
+Exception at PC 0x00007FF9A180804A
+Unable to capture context for thread 12896 in process 9804, can not generate back trace
+Unable to capture context for thread 18388 in process 9804, can not generate back trace
+Unable to capture context for thread 23264 in process 9804, can not generate back trace
+Exception at PC 0x00007FF8F625BB93
+Printing stacktrace...
+
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+[0]  [0x00007FF8F625BB93]
+[1]  [0x00007FF8F625BB93]
+[2]  [0x00007FF8F625B4A1]
+[3]  [0x00007FF8F625B3EF]
+[4]  [0x00007FF8F62419FE]
+[5]  [0x00007FF8F6240ED1]
+[6]  [0x00007FF8F6240D76]
+[7]  [0x00007FF8F61E79F6]
+[8]  [0x00007FF8F61D7AFB]
+[9]  [0x00007FF8F62FE90A]
+[10]  [0x00007FF8F6319F87]
+[11]  [0x00007FF8F631A05F]
+[12] (BaseThreadInitThunk+0x17) [0x00007FF9A314E8D7]
+[13] (RtlUserThreadStart+0x2c) [0x00007FF9A436C53C]
+Done
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A
+Exception at PC 0x00007FF9A180804A

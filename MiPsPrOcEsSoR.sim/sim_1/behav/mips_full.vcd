@@ -1,0 +1,911 @@
+$date
+   Fri Oct 24 10:52:55 2025
+$end
+$version
+  2016.2
+$end
+$timescale
+  1ps
+$end
+$scope module MIPS_top_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " reset $end
+$var wire 16 # pc_current [15:0] $end
+$var wire 16 $ pc_next [15:0] $end
+$var wire 16 % instruction [15:0] $end
+$var wire 16 & read_data1 [15:0] $end
+$var wire 16 ' read_data2 [15:0] $end
+$var wire 16 ( alu_input2 [15:0] $end
+$var wire 16 ) alu_out [15:0] $end
+$scope module dut $end
+$var wire 1 * clk $end
+$var wire 1 + reset $end
+$var wire 16 # pc_current [15:0] $end
+$var wire 16 $ pc_next [15:0] $end
+$var wire 16 % instruction [15:0] $end
+$var wire 16 & read_data1 [15:0] $end
+$var wire 16 ' read_data2 [15:0] $end
+$var wire 16 ( alu_input2 [15:0] $end
+$var wire 16 ) alu_out [15:0] $end
+$var wire 4 , opcode [3:0] $end
+$var wire 4 - alu_sel [3:0] $end
+$var wire 3 . rs [2:0] $end
+$var wire 3 / rt [2:0] $end
+$var wire 3 0 rd [2:0] $end
+$var wire 3 1 func [2:0] $end
+$var wire 3 2 write_reg [2:0] $end
+$var wire 3 3 imm_ext [2:0] $end
+$var wire 3 4 mem_data [2:0] $end
+$var wire 3 5 branch_addr [2:0] $end
+$var wire 6 6 imm [5:0] $end
+$var wire 1 7 zero $end
+$var wire 1 8 reg_dst $end
+$var wire 1 9 alu_src $end
+$var wire 1 : mem_to_reg $end
+$var wire 1 ; reg_write $end
+$var wire 1 < mem_read $end
+$var wire 1 = mem_write $end
+$var wire 1 > branch $end
+$scope module PC_inst $end
+$var wire 1 * clk $end
+$var wire 1 + reset $end
+$var wire 16 $ pc_next [15:0] $end
+$var reg 16 ? pc_current [15:0] $end
+$upscope $end
+$scope module IM $end
+$var wire 16 # address [15:0] $end
+$var reg 16 @ instruction [15:0] $end
+$var reg 320 A memory [0:19] $end
+$upscope $end
+$scope module ID $end
+$var wire 16 % instruction [15:0] $end
+$var wire 4 , opcode [3:0] $end
+$var wire 3 . rs [2:0] $end
+$var wire 3 / rt [2:0] $end
+$var wire 3 0 rd [2:0] $end
+$var wire 3 1 func [2:0] $end
+$var wire 6 6 imm [5:0] $end
+$upscope $end
+$scope module CU $end
+$var wire 4 , opcode [3:0] $end
+$var reg 1 B reg_dst $end
+$var reg 1 C alu_src $end
+$var reg 1 D mem_to_reg $end
+$var reg 1 E reg_write $end
+$var reg 1 F mem_read $end
+$var reg 1 G mem_write $end
+$var reg 1 H branch $end
+$upscope $end
+$scope module RF $end
+$var wire 1 * clk $end
+$var wire 1 ; reg_write $end
+$var wire 3 . read_reg1 [2:0] $end
+$var wire 3 / read_reg2 [2:0] $end
+$var wire 3 2 write_reg [2:0] $end
+$var wire 16 I write_data [15:0] $end
+$var wire 16 & read_data1 [15:0] $end
+$var wire 16 ' read_data2 [15:0] $end
+$var reg 128 J reg_mem [0:7] $end
+$scope begin Block97_6 $end
+$var reg 32 K wmemtrnsf_fd $end
+$scope begin Block97_7 $end
+$var reg 32 L i1 $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module SE $end
+$var wire 6 6 imm_in [5:0] $end
+$var wire 16 M imm_out [15:0] $end
+$upscope $end
+$scope module ALUC $end
+$var wire 4 , opcode [3:0] $end
+$var wire 3 1 func [2:0] $end
+$var reg 4 N alu_sel [3:0] $end
+$upscope $end
+$scope module ALU $end
+$var wire 16 & a [15:0] $end
+$var wire 16 ( b [15:0] $end
+$var wire 4 - alu_sel [3:0] $end
+$var reg 16 O alu_out [15:0] $end
+$var wire 1 7 zero $end
+$upscope $end
+$scope module DM $end
+$var wire 1 * clk $end
+$var wire 1 < mem_read $end
+$var wire 1 = mem_write $end
+$var wire 16 ) address [15:0] $end
+$var wire 16 ' write_data [15:0] $end
+$var reg 16 P read_data [15:0] $end
+$var reg 4096 Q memory [0:255] $end
+$scope begin Block165_12 $end
+$var reg 32 R wmemtrnsf_fd $end
+$scope begin Block165_13 $end
+$var reg 32 S i1 $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module BA $end
+$var wire 16 # pc_out [15:0] $end
+$var wire 16 T imm_ext [15:0] $end
+$var wire 16 U branch_addr [15:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+1!
+1"
+b0 #
+b10 $
+b100100000 %
+b10101 &
+b10101 '
+b10101 (
+b101010 )
+1*
+1+
+b0 ,
+b0 -
+b0 .
+b100 /
+b100 0
+b0 1
+b100 2
+b0 3
+b0 4
+bx 5
+b100000 6
+07
+18
+09
+0:
+1;
+0<
+0=
+0>
+b0 ?
+b100100000 @
+b1001000000000000100100001000000110100001000000011010000110000011001110000100000000001010110100000001010101100000100100100000000110110010000000110111001010000000100100010000000110100001100000110011100011000000001001111101000000101010011000011010001100000000100100011000001000101011000000001001001110000001101001000 A
+1B
+0C
+0D
+1E
+0F
+0G
+0H
+b101010 I
+b101010000000000000000000000000000000000000000000011110000000000010101000000000001010100000000000011110000000000100000 J
+b10 K
+b1000 L
+b1111111111100000 M
+b0 N
+b101010 O
+b0 P
+bx0000000000000000xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx Q
+b10 R
+b100000000 S
+bz000 T
+bx U
+$end
+#6000
+0!
+0*
+#12000
+1!
+b10101 &
+b101010 '
+b101010 (
+b111111 )
+1*
+07
+b0 ?
+b111111 I
+b101010000000000000000000000000000000000000000000011110000000000101010000000000001010100000000000011110000000000100000 J
+b1000 L
+b111111 O
+b0 P
+b100000000 S
+#18000
+0!
+0*
+#20000
+0"
+0+
+#24000
+1!
+b10 #
+b100 $
+b100100001 %
+b10101 &
+b111111 '
+b111111 (
+b1111111111010110 )
+1*
+b1 -
+b1 1
+b1 3
+bx 5
+b100001 6
+07
+b10 ?
+b100100001 @
+b1111111111010110 I
+b101010000000000000000000000000000000000000000000011110000000000111111000000000001010100000000000011110000000000100000 J
+b1000 L
+b1111111111100001 M
+b1 N
+b1111111111010110 O
+b0 P
+b100000000 S
+bz001 T
+#30000
+0!
+0*
+#36000
+1!
+b100 #
+b110 $
+b1101000010 %
+b0 &
+b10101 '
+b10101 (
+b0 )
+1*
+b10 -
+b1 .
+b101 /
+b0 0
+b10 1
+b0 2
+b10 3
+bx 5
+b10 6
+17
+b100 ?
+b1101000010 @
+b0 I
+b101010000000000000000000000000000000000000000000011111111111111010110000000000001010100000000000011110000000000100000 J
+b1000 L
+b10 M
+b10 N
+b0 O
+b0 P
+b100000000 S
+bz010 T
+#42000
+0!
+0*
+#48000
+1!
+b110 #
+b1000 $
+b1101000011 %
+b0 &
+b10101 '
+b10101 (
+b10101 )
+1*
+b11 -
+b11 1
+b11 3
+bx 5
+b11 6
+07
+b110 ?
+b1101000011 @
+b10101 I
+b11111111111111010110000000000001010100000000000011110000000000100000 J
+b1000 L
+b11 M
+b11 N
+b10101 O
+b0 P
+b100000000 S
+bz011 T
+#54000
+0!
+0*
+#60000
+1!
+b1000 #
+b1010 $
+b11001110000 %
+b1111 &
+b0 '
+b0 (
+b1111 )
+1*
+b0 -
+b11 .
+b1 /
+b110 0
+b0 1
+b110 2
+b0 3
+bx 5
+b110000 6
+07
+b1000 ?
+b11001110000 @
+b1111 I
+b101010000000000000000000000000000000000000000000011111111111111010110000000000001010100000000000011110000000000100000 J
+b1000 L
+b1111111111110000 M
+b0 N
+b1111 O
+b0 P
+b100000000 S
+bz000 T
+#66000
+0!
+0*
+#72000
+1!
+b1010 #
+b1100 $
+b1000000000010101 %
+b10101 &
+b10101 '
+b101 (
+b11010 )
+1*
+b1000 ,
+b0 .
+b0 /
+b10 0
+b101 1
+b0 2
+b101 3
+bx 5
+b10101 6
+07
+08
+19
+1:
+1<
+b1010 ?
+b1000000000010101 @
+0B
+1C
+1D
+1E
+1F
+0G
+0H
+b0 I
+b101010000000000000000000000000000000000000000000011111111111111010110000000000001010100000000000011110000000000100000 J
+b1000 L
+b10101 M
+b0 N
+b11010 O
+b0 P
+b100000000 S
+bz101 T
+#78000
+0!
+0*
+#84000
+1!
+b1100 #
+b1110 $
+b1010000000101010 %
+b0 &
+b0 '
+b10 (
+b10 )
+1*
+b1010 ,
+b101 0
+b10 1
+b10 3
+bx 4
+bx 5
+b101010 6
+07
+0:
+0;
+0<
+1=
+b1100 ?
+b1010000000101010 @
+0B
+1C
+0D
+0E
+0F
+1G
+0H
+b10 I
+b11111111111111010110000000000001010100000000000011110000000000100000 J
+b1000 L
+b1111111111101010 M
+b0 N
+b10 O
+bx P
+b100000000 S
+bz010 T
+#90000
+0!
+0*
+#96000
+1!
+b1110 #
+b10000 $
+b1100000100100100 %
+b1111111111010110 '
+b1111111111010110 (
+b1111111111010110 )
+1*
+b1100 ,
+b100 /
+b100 0
+b100 1
+b100 2
+b100 3
+b0 4
+bx 5
+b100100 6
+07
+09
+0=
+1>
+b1110 ?
+b1100000100100100 @
+0B
+0C
+0D
+0E
+0F
+0G
+1H
+b1111111111010110 I
+b1000 L
+b1111111111100100 M
+b0 N
+b1111111111010110 O
+b0 P
+b100000000 S
+bz100 T
+#102000
+0!
+0*
+#108000
+1!
+b10000 #
+b10010 $
+b1101100100 %
+b0 &
+b10101 '
+b10101 (
+b10101 )
+1*
+b0 ,
+b100 -
+b1 .
+b101 /
+b100 2
+bx 5
+07
+18
+1;
+0>
+b10000 ?
+b1101100100 @
+1B
+0C
+0D
+1E
+0F
+0G
+0H
+b10101 I
+b1000 L
+b100 N
+b10101 O
+b0 P
+b100000000 S
+#114000
+0!
+0*
+#120000
+1!
+b10010 #
+b10100 $
+b11011100101 %
+b1111 &
+b1111 '
+b1111 (
+b0 )
+1*
+b1111 -
+b11 .
+b11 /
+b101 1
+b101 3
+bx 5
+b100101 6
+17
+b10010 ?
+b11011100101 @
+b0 I
+b11110000000000010101000000000001010100000000000011110000000000100000 J
+b1000 L
+b1111111111100101 M
+b1111 N
+b0 O
+b0 P
+b100000000 S
+bz101 T
+#126000
+0!
+0*
+#132000
+1!
+b10100 #
+b10110 $
+b100100010 %
+b0 &
+b0 '
+b0 (
+1*
+b10 -
+b0 .
+b100 /
+b10 1
+b10 3
+bx 5
+b100010 6
+b10100 ?
+b100100010 @
+b11110000000000000000000000000001010100000000000011110000000000100000 J
+b1000 L
+b1111111111100010 M
+b10 N
+b0 O
+b0 P
+b100000000 S
+bz010 T
+#138000
+0!
+0*
+#144000
+1!
+b10110 #
+b11000 $
+b1101000011 %
+b0 &
+b10101 '
+b10101 (
+b10101 )
+1*
+b11 -
+b1 .
+b101 /
+b0 0
+b11 1
+b0 2
+b11 3
+bx 5
+b11 6
+07
+b10110 ?
+b1101000011 @
+b10101 I
+b11110000000000000000000000000001010100000000000011110000000000100000 J
+b1000 L
+b11 M
+b11 N
+b10101 O
+b0 P
+b100000000 S
+bz011 T
+#150000
+0!
+0*
+#156000
+1!
+b11000 #
+b11010 $
+b11001110001 %
+b1111 &
+b0 '
+b0 (
+b1111 )
+1*
+b1 -
+b11 .
+b1 /
+b110 0
+b1 1
+b110 2
+b1 3
+bx 5
+b110001 6
+07
+b11000 ?
+b11001110001 @
+b1111 I
+b101010000000000000000000000000000000000000000000011110000000000000000000000000001010100000000000011110000000000100000 J
+b1000 L
+b1111111111110001 M
+b1 N
+b1111 O
+b0 P
+b100000000 S
+bz001 T
+#162000
+0!
+0*
+#168000
+1!
+b11010 #
+b11100 $
+b1000000001001111 %
+b10101 &
+b111 (
+b11100 )
+1*
+b1000 ,
+b0 -
+b0 .
+b1 0
+b111 1
+b1 2
+b111 3
+bx 5
+b1111 6
+07
+08
+19
+1:
+1<
+b11010 ?
+b1000000001001111 @
+0B
+1C
+1D
+1E
+1F
+0G
+0H
+b0 I
+b101010000000000000000000000000000000000000000000011110000000000000000000000000001010100000000000011110000000000100000 J
+b1000 L
+b1111 M
+b0 N
+b11100 O
+b0 P
+b100000000 S
+bz111 T
+#174000
+0!
+0*
+#180000
+1!
+b11100 #
+b11110 $
+b1010000001010100 %
+b100 (
+b11001 )
+1*
+b1010 ,
+b10 0
+b100 1
+b100 3
+bx 4
+bx 5
+b10100 6
+07
+0:
+0;
+0<
+1=
+b11100 ?
+b1010000001010100 @
+0B
+1C
+0D
+0E
+0F
+1G
+0H
+b11001 I
+b101010000000000000000000000000000000000000000000011110000000000000000000000000001010100000000000011110000000000100000 J
+b1000 L
+b10100 M
+b0 N
+b11001 O
+bx P
+b100000000 S
+bz100 T
+#186000
+0!
+0*
+#192000
+1!
+b11110 #
+b100000 $
+b1100001101000110 %
+b0 &
+b10101 '
+b10101 (
+b10101 )
+1*
+b1100 ,
+b1 .
+b101 /
+b0 0
+b110 1
+b101 2
+b110 3
+b0 4
+bx 5
+b110 6
+07
+09
+0=
+1>
+b11110 ?
+b1100001101000110 @
+0B
+0C
+0D
+0E
+0F
+0G
+1H
+b10101 I
+b1000 L
+b110 M
+b0 N
+b10101 O
+b0 P
+bx0000000000000000xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx0000000000000000xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx Q
+b100000000 S
+bz110 T
+#198000
+0!
+0*
+#204000
+1!
+b100000 #
+b100010 $
+b100100011 %
+b10101 &
+b0 '
+b0 (
+1*
+b0 ,
+b11 -
+b0 .
+b100 /
+b100 0
+b11 1
+b100 2
+b11 3
+bx 5
+b100011 6
+18
+1;
+0>
+b100000 ?
+b100100011 @
+1B
+0C
+0D
+1E
+0F
+0G
+0H
+b1000 L
+b1111111111100011 M
+b11 N
+b10101 O
+b0 P
+b100000000 S
+bz011 T
+#210000
+0!
+0*
+#216000
+1!
+b100010 #
+b100100 $
+b10001010110 %
+b0 &
+b0 '
+b0 (
+b0 )
+1*
+b1111 -
+b10 .
+b1 /
+b10 0
+b110 1
+b10 2
+b110 3
+bx 5
+b10110 6
+17
+b100010 ?
+b10001010110 @
+b0 I
+b101010000000000000000000000000000000000000000000011110000000000010101000000000001010100000000000011110000000000100000 J
+b1000 L
+b10110 M
+b1111 N
+b0 O
+b0 P
+b100000000 S
+bz110 T
+#222000
+0!
+0*
+#228000
+1!
+b100100 #
+b100110 $
+b100100111 %
+b10101 &
+b10101 '
+b10101 (
+1*
+b0 .
+b100 /
+b100 0
+b111 1
+b100 2
+b111 3
+bx 5
+b100111 6
+b100100 ?
+b100100111 @
+b101010000000000000000000000000000000000000000000011110000000000010101000000000001010100000000000011110000000000100000 J
+b1000 L
+b1111111111100111 M
+b1111 N
+b0 O
+b0 P
+b100000000 S
+bz111 T
+#234000
+0!
+0*
+#240000
+1!
+b100110 #
+b101000 $
+b1101001000 %
+b0 &
+b10101 '
+b10101 (
+b10101 )
+1*
+b0 -
+b1 .
+b101 /
+b1 0
+b0 1
+b1 2
+b0 3
+bx 5
+b1000 6
+07
+b100110 ?
+b1101001000 @
+b10101 I
+b101010000000000000000000000000000000000000000000011110000000000000000000000000001010100000000000011110000000000100000 J
+b1000 L
+b1000 M
+b0 N
+b10101 O
+b0 P
+b100000000 S
+bz000 T
+#246000
+0!
+0*
+#252000
+1!
+1*
